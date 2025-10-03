@@ -1,0 +1,12 @@
+# Core ML / CV
+ultralytics==8.3.34
+opencv-python
+numpy
+pillow
+
+# Gradio app
+gradio==4.44.0
+
+# Torch (install separately for your system, not pinned here)
+# On Colab: handled automatically by Ultralytics
+# Locally: install from https://pytorch.org/get-started/locally/
